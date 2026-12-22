@@ -6,6 +6,8 @@
 
 ## Preview
 
+[Kids product page](https://prismowerks.github.io/Home/kids.html) · [Interactive treehouse preview](https://prismowerks.github.io/Home/demo/index.html#kids) · [Inventor City gallery](https://prismowerks.github.io/Home/kids.html#inventor-city)
+
 An illustrative Home ecosystem view of the original generic Kids treehouse. Explore the arcade, cinema, reading nook, music and mission stations. All household details are fictional.
 
 ![Prismo Kids illustrated treehouse with sample station controls](docs/screenshots/overview.png)
@@ -14,7 +16,7 @@ An illustrative Home ecosystem view of the original generic Kids treehouse. Expl
 
 Inventor City is an original, playable STEM sandbox currently in private development. Invent a robot or car, build and furnish its home, explore a town, cook a meal, grow ingredients and experiment with how useful machines and infrastructure work. Discovery milestones reward trying new things rather than repeating actions.
 
-The following screenshots were captured from the current workshop prototype in an isolated local browser harness with an invented town, machines and progress. There were no connected accounts, household data, or runtime media in the capture.
+The following existing screenshots were captured from the workshop prototype in an isolated local browser harness with an invented town, machines and progress. There were no connected accounts, household data, or runtime media in the capture.
 
 [![Inventor City construction tools, sample house, bridge and robot](docs/screenshots/inventor-city-build.png)](docs/screenshots/inventor-city-build.png)
 
@@ -35,7 +37,7 @@ The following screenshots were captured from the current workshop prototype in a
 | In private development | Planned / not released |
 | --- | --- |
 | Treehouse navigation and parent-managed stations | Tested public distribution |
-| Inventor City and saved creations | Live family co-play and friend invitations |
+| Inventor City and saved creations | Live family co-play, free-build and cooperative resource/delegation modes, friend invitations |
 | Profile-scoped checkpoints and approved snapshot visits | Parent building client through Prismocade |
 | Touch, keyboard and standard/legacy gamepad mapping | Physical PS3 controller verification and optional licensed Minecraft integration |
 
